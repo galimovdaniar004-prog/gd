@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные строки -->
+    <string name="app_name">Музыкальный плеер</string>
+    <string name="song_title">Название трека</string>
+    <string name="artist_name">Исполнитель</string>
+    <string name="album_cover">Обложка альбома</string>
+
+    <!-- Элементы управления -->
+    <string name="play_pause">Воспроизвести/Пауза</string>
+    <string name="previous_track">Предыдущий трек</string>
+    <string name="next_track">Следующий трек</string>
+    <string name="shuffle">Перемешать</string>
+    <string name="repeat">Повтор</string>
+    <string name="favorite">Добавить в избранное</string>
+    <string name="add_to_playlist">Добавить в плейлист</string>
+    <string name="create_playlist">Создать плейлист</string>
+    <string name="playlist_name">Название плейлиста</string>
+    <string name="create">Создать</string>
+    <string name="cancel">Отмена</string>
+
+    <!-- Время -->
+    <string name="current_time">0:00</string>
+    <string name="total_time">4:20</string>
+
+    <!-- Дополнительные -->
+    <string name="album_cover_description">Обложка музыкального альбома</string>
+</resources>
